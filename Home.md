@@ -30,6 +30,7 @@ Last updated: March 16, 2026
 * [Timeline View](Timeline-View)
 * [Search & Bisect](Search-and-Bisect)
 * [Live Event Stream](Live-Event-Stream)
+* [CLI Commands](CLI-Commands)
 
 ### Development Guide
 * [Contributing](Contributing)
